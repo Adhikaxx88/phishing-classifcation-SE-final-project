@@ -215,7 +215,7 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 				{/* LEFT COLUMN */}
 				<div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
 					{/* URL input card */}
-					<CyberCard style={{ padding: 24 }}>
+					<CyberCard style={{ padding: isMobile ? 16 : 24 }}>
 						<SectionLabel>{t("targetUrl")}</SectionLabel>
 						<div style={{ position: "relative" }}>
 							<div style={{ display: "flex", gap: 8, marginBottom: 14 }}>
