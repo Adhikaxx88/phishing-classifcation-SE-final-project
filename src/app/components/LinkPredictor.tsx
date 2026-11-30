@@ -178,7 +178,7 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 	const hasResult = label !== null && accuracy !== null && legitProb !== null;
 
 	const btnSec: React.CSSProperties = { padding: "9px 16px", borderRadius: 8, background: "rgba(0,255,255,0.06)", border: "1px solid rgba(0,255,255,0.22)", color: "#00ffff", fontSize: 12, cursor: "pointer", display: "flex", alignItems: "center", gap: 6, textDecoration: "none" };
-	const btnIcon: React.CSSProperties = { padding: "10px 12px", borderRadius: 8, background: "rgba(0,255,157,0.07)", border: "1px solid rgba(0,255,157,0.22)", color: "#00ff9d", cursor: "pointer", display: "flex", alignItems: "center" };
+	const btnIcon: React.CSSProperties = { padding: isMobile ? "10px 9px" : "10px 12px", borderRadius: 8, background: "rgba(0,255,157,0.07)", border: "1px solid rgba(0,255,157,0.22)", color: "#00ff9d", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 };
 	const btnReport: React.CSSProperties = {
 		padding: "9px 16px", borderRadius: 8,
 		background: "rgba(255,165,0,0.08)",
