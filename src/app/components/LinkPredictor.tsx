@@ -224,7 +224,18 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 									onChange={(e) => setUrl(e.target.value)}
 									onKeyDown={(e) => e.key === "Enter" && handleAnalyze()}
 									placeholder="https://example.com"
-									style={{ flex: 1, padding: "11px 14px", borderRadius: 8, background: "rgba(255,255,255,0.04)", border: "1px solid rgba(0,255,157,0.25)", color: "#e0e0e0", outline: "none", fontFamily: "monospace", fontSize: 13 }}
+									style={{
+										flex: 1,
+										minWidth: 0,
+										padding: isMobile ? "11px 10px" : "11px 14px",
+										borderRadius: 8,
+										background: "rgba(255,255,255,0.04)",
+										border: "1px solid rgba(0,255,157,0.25)",
+										color: "#e0e0e0",
+										outline: "none",
+										fontFamily: "monospace",
+										fontSize: isMobile ? 11 : 13
+									}}
 									onFocus={(e) => { e.target.style.borderColor = "#00ff9d"; e.target.style.boxShadow = "0 0 12px rgba(0,255,157,0.3)"; setInputFocused(true); }}
 									onBlur={(e) => { e.target.style.borderColor = "rgba(0,255,157,0.25)"; e.target.style.boxShadow = "none"; setInputFocused(false); }}
 								/>
