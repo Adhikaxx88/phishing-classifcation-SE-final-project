@@ -380,9 +380,10 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 											? <ShieldAlert style={{ width: 44, height: 44, color: "#ff3b3b", filter: "drop-shadow(0 0 10px #ff3b3b)", flexShrink: 0 }} />
 											: <ShieldCheck style={{ width: 44, height: 44, color: "#00ff9d", filter: "drop-shadow(0 0 10px #00ff9d)", flexShrink: 0 }} />
 										}
-										<div>
-											<p style={{ fontSize: 10, letterSpacing: "0.2em", color: "rgba(224,224,224,0.4)", margin: "0 0 4px 0" }}>{t("verdict")}</p>
-											<p style={{ fontSize: 30, fontWeight: 800, letterSpacing: "0.15em", color: isPhishing ? "#ff3b3b" : "#00ff9d", textShadow: isPhishing ? "0 0 14px #ff3b3b" : "0 0 14px #00ff9d", margin: 0 }}>{label}</p>
+										<div style={{ minWidth: 0, flex: 1 }}>
+											<p style={{ fontSize: isMobile ? 20 : 28, fontWeight: 800, letterSpacing: isMobile ? "0.04em" : "0.15em", lineHeight: 1.2, color: isPhishing ? "#ff3b3b" : "#00ff9d", textShadow: isPhishing ? "0 0 14px #ff3b3b" : "0 0 14px #00ff9d", margin: 0, overflowWrap: "anywhere" }}>
+												{label}
+											</p>
 										</div>
 									</div>
 
