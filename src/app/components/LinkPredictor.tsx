@@ -197,8 +197,8 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 
 	return (
 		<div style={{ width: "100%" }}>
-			<div style={{ textAlign: "center", marginBottom: 32 }}>
-				<h1 style={{ fontSize: 34, fontWeight: 800, letterSpacing: "0.2em", textTransform: "uppercase", margin: "0 0 6px 0" }}>
+			<div style={{ textAlign: "center", marginBottom: 32, paddingTop: isMobile ? 16 : 0 }}>
+				<h1 style={{ fontSize: isMobile ? 24 : 34, fontWeight: 800, letterSpacing: isMobile ? "0.12em" : "0.2em", textTransform: "uppercase", margin: "0 0 6px 0" }}>
 					<GlitchText text={t("linkPredictor")} />
 				</h1>
 				<p style={{ fontSize: 11, letterSpacing: "0.25em", color: "rgba(0,255,255,0.5)", margin: 0 }}>
@@ -254,10 +254,10 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 							onMouseEnter={() => setBtnHovered(true)}
 							onMouseLeave={() => setBtnHovered(false)}
 							style={{
-								width: "100%", padding: "13px 0", borderRadius: 12,
+								width: "100%", padding: isMobile ? "12px 8px" : "13px 0", borderRadius: 12,
 								background: "linear-gradient(135deg, rgba(0,255,157,0.14), rgba(0,255,255,0.08))",
 								border: "1px solid rgba(0,255,157,0.5)", color: "#00ff9d",
-								textShadow: "0 0 10px #00ff9d", fontSize: 13, fontWeight: 700,
+								textShadow: "0 0 10px #00ff9d", fontSize: isMobile ? 12 : 13, fontWeight: 700,
 								letterSpacing: "0.18em", textTransform: "uppercase",
 								cursor: isAnalyzing ? "not-allowed" : "pointer",
 								opacity: isAnalyzing ? 0.6 : 1,
@@ -286,14 +286,14 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 					</CyberCard>
 
 					{/* QR / Barcode scanner */}
-					<CyberCard style={{ padding: 24 }}>
+					<CyberCard style={{ padding: isMobile ? 16 : 24 }}>
 						<SectionLabel color="#00ffff">{t("qrScanner")}</SectionLabel>
 						{!isScanning && (
 							<div style={{ display: "flex", gap: 10 }}>
-								<button onClick={startCameraScanning} style={{ ...btnSec, flex: 1, justifyContent: "center" }}>
+								<button onClick={startCameraScanning} style={{ ...btnSec, flex: 1, justifyContent: "center", minHeight: isMobile ? 48 : undefined, boxSizing: "border-box" }}>
 									<Camera style={{ width: 14, height: 14 }} />&nbsp;{t("camera")}
 								</button>
-								<label style={{ ...btnSec, flex: 1, justifyContent: "center", cursor: "pointer" }}>
+								<label style={{ ...btnSec, flex: 1, justifyContent: "center", cursor: "pointer", minHeight: isMobile ? 48 : undefined, boxSizing: "border-box" }}>
 									<Upload style={{ width: 14, height: 14 }} />&nbsp;{t("upload")}
 									<input ref={fileInputRef} type="file" accept="image/*" onChange={handleImageUpload} style={{ display: "none" }} />
 								</label>
@@ -380,9 +380,10 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 											? <ShieldAlert style={{ width: 44, height: 44, color: "#ff3b3b", filter: "drop-shadow(0 0 10px #ff3b3b)", flexShrink: 0 }} />
 											: <ShieldCheck style={{ width: 44, height: 44, color: "#00ff9d", filter: "drop-shadow(0 0 10px #00ff9d)", flexShrink: 0 }} />
 										}
-										<div>
-											<p style={{ fontSize: 10, letterSpacing: "0.2em", color: "rgba(224,224,224,0.4)", margin: "0 0 4px 0" }}>{t("verdict")}</p>
-											<p style={{ fontSize: 30, fontWeight: 800, letterSpacing: "0.15em", color: isPhishing ? "#ff3b3b" : "#00ff9d", textShadow: isPhishing ? "0 0 14px #ff3b3b" : "0 0 14px #00ff9d", margin: 0 }}>{label}</p>
+										<div style={{ minWidth: 0, flex: 1 }}>
+											<p style={{ fontSize: isMobile ? 20 : 28, fontWeight: 800, letterSpacing: isMobile ? "0.04em" : "0.15em", lineHeight: 1.2, color: isPhishing ? "#ff3b3b" : "#00ff9d", textShadow: isPhishing ? "0 0 14px #ff3b3b" : "0 0 14px #00ff9d", margin: 0, overflowWrap: "anywhere" }}>
+												{label}
+											</p>
 										</div>
 									</div>
 
