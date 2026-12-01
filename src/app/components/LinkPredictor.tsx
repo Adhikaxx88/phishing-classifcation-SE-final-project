@@ -198,7 +198,7 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 	return (
 		<div style={{ width: "100%" }}>
 			<div style={{ textAlign: "center", marginBottom: 32 }}>
-				<h1 style={{ fontSize: 34, fontWeight: 800, letterSpacing: "0.2em", textTransform: "uppercase", margin: "0 0 6px 0" }}>
+				<h1 style={{ fontSize: isMobile ? 24 : 34, fontWeight: 800, letterSpacing: isMobile ? "0.12em" : "0.2em", textTransform: "uppercase", margin: "0 0 6px 0" }}>
 					<GlitchText text={t("linkPredictor")} />
 				</h1>
 				<p style={{ fontSize: 11, letterSpacing: "0.25em", color: "rgba(0,255,255,0.5)", margin: 0 }}>
