@@ -286,7 +286,7 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 					</CyberCard>
 
 					{/* QR / Barcode scanner */}
-					<CyberCard style={{ padding: 24 }}>
+					<CyberCard style={{ padding: isMobile ? 16 : 24 }}>
 						<SectionLabel color="#00ffff">{t("qrScanner")}</SectionLabel>
 						{!isScanning && (
 							<div style={{ display: "flex", gap: 10 }}>
