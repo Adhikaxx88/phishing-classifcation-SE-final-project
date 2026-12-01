@@ -290,10 +290,10 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 						<SectionLabel color="#00ffff">{t("qrScanner")}</SectionLabel>
 						{!isScanning && (
 							<div style={{ display: "flex", gap: 10 }}>
-								<button onClick={startCameraScanning} style={{ ...btnSec, flex: 1, justifyContent: "center" }}>
+								<button onClick={startCameraScanning} style={{ ...btnSec, flex: 1, justifyContent: "center", minHeight: isMobile ? 48 : undefined, boxSizing: "border-box" }}>
 									<Camera style={{ width: 14, height: 14 }} />&nbsp;{t("camera")}
 								</button>
-								<label style={{ ...btnSec, flex: 1, justifyContent: "center", cursor: "pointer" }}>
+								<label style={{ ...btnSec, flex: 1, justifyContent: "center", cursor: "pointer", minHeight: isMobile ? 48 : undefined, boxSizing: "border-box" }}>
 									<Upload style={{ width: 14, height: 14 }} />&nbsp;{t("upload")}
 									<input ref={fileInputRef} type="file" accept="image/*" onChange={handleImageUpload} style={{ display: "none" }} />
 								</label>
