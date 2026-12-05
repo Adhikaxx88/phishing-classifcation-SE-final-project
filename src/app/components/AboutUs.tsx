@@ -51,12 +51,6 @@ const collaborators = [
       "Frontend Developer - Implemented the responsive interface, focusing on usability and visual consistency.",
   },
   {
-    name: "Daniel",
-    role: "Daniel Sebastian Winata 2802392652",
-    description:
-      "UI/UX Designer - Contributed to the interface and user experience to make the application clear and intuitive.",
-  },
-  {
     name: "Andrewyungg",
     role: "Andrew Yung 2802394424",
     description:
