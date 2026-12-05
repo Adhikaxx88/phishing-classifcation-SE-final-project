@@ -242,9 +242,6 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 								<button onClick={handlePaste} style={btnIcon}><ClipboardPaste style={{ width: 16, height: 16 }} /></button>
 								<button onClick={handleCopyUrl} style={btnIcon}><Copy style={{ width: 16, height: 16 }} /></button>
 							</div>
-							{inputFocused && (
-								<div style={{ position: "absolute", bottom: 0, left: 0, height: 2, width: "100%", background: "linear-gradient(90deg, #00ff9d, #00ffff)", boxShadow: "0 0 8px #00ff9d", animation: "cyber-sweep-line 0.3s ease forwards", transformOrigin: "left", pointerEvents: "none" }} />
-							)}
 						</div>
 
 						<button
