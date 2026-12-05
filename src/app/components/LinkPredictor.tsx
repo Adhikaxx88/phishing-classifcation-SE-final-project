@@ -316,19 +316,45 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 
 					{/* System log */}
 					<CyberCard style={{ overflow: "hidden" }}>
-						<button onClick={() => setShowTerminal((v) => !v)} style={{ width: "100%", display: "flex", alignItems: "center", justifyContent: "space-between", padding: "14px 20px", background: "none", border: "none", cursor: "pointer", color: "rgba(0,255,157,0.7)" }}>
-							<div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-								<Terminal style={{ width: 14, height: 14 }} />
+						<div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "10px 14px" }}>
+							<button
+								onClick={() => setShowTerminal((v) => !v)}
+								style={{ flex: 1, minWidth: 0, display: "flex", alignItems: "center", gap: 8, padding: "4px 0", background: "none", border: "none", cursor: "pointer", color: "rgba(0,255,157,0.7)", textAlign: "left", }}
+							>
+								<Terminal style={{ width: 14, height: 14, flexShrink: 0 }} />
 								<span style={{ fontSize: 10, letterSpacing: "0.2em" }}>{t("systemLog")}</span>
-								{terminalLogs.length > 0 && <span style={{ fontSize: 10, padding: "1px 6px", borderRadius: 4, background: "rgba(0,255,157,0.15)", color: "#00ff9d" }}>{terminalLogs.length}</span>}
-							</div>
-							<div style={{ display: "flex", alignItems: "center", gap: 4 }}>
-								<button onClick={(e) => { e.stopPropagation(); setTerminalLogs([]); }} style={{ background: "none", border: "none", cursor: "pointer", color: "rgba(255,59,59,0.6)", padding: "2px 4px", display: "flex", alignItems: "center" }}>
-									<Trash2 style={{ width: 12, height: 12 }} />
-								</button>
-								{showTerminal ? <ChevronUp style={{ width: 14, height: 14 }} /> : <ChevronDown style={{ width: 14, height: 14 }} />}
-							</div>
-						</button>
+								{terminalLogs.length > 0 && (
+									<span style={{ fontSize: 10, padding: "1px 6px", borderRadius: 4, background: "rgba(0,255,157,0.15)", color: "#00ff9d" }}>
+										{terminalLogs.length}
+									</span>
+								)}
+								<span style={{ marginLeft: "auto", display: "flex", flexShrink: 0 }}>
+									{showTerminal
+										? <ChevronUp style={{ width: 14, height: 14 }} />
+										: <ChevronDown style={{ width: 14, height: 14 }} />}
+								</span>
+							</button>
+							<button
+								onClick={() => setTerminalLogs([])}
+								title="Clear system log"
+								aria-label="Clear system log"
+								style={{
+									width: 34,
+									height: 34,
+									flexShrink: 0,
+									display: "flex",
+									alignItems: "center",
+									justifyContent: "center",
+									background: "rgba(255,59,59,0.06)",
+									border: "1px solid rgba(255,59,59,0.2)",
+									borderRadius: 6,
+									cursor: "pointer",
+									color: "rgba(255,59,59,0.7)",
+								}}
+							>
+								<Trash2 style={{ width: 14, height: 14 }} />
+							</button>
+						</div>
 						<AnimatePresence>
 							{showTerminal && (
 								<motion.div initial={{ height: 0 }} animate={{ height: 150 }} exit={{ height: 0 }} transition={{ duration: shouldReduceMotion ? 0 : 0.2 }} style={{ overflow: "hidden" }}>
