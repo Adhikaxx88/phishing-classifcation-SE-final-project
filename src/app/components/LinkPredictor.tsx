@@ -254,7 +254,7 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 							onMouseEnter={() => setBtnHovered(true)}
 							onMouseLeave={() => setBtnHovered(false)}
 							style={{
-								width: "100%", padding: isMobile ? "12px 8px" : "13px 0", borderRadius: 12,
+								width: "100%", minHeight: isMobile ? 44 : undefined, padding: isMobile ? "12px 8px" : "13px 0", boxSizing: "border-box", borderRadius: 12,
 								background: "linear-gradient(135deg, rgba(0,255,157,0.14), rgba(0,255,255,0.08))",
 								border: "1px solid rgba(0,255,157,0.5)", color: "#00ff9d",
 								textShadow: "0 0 10px #00ff9d", fontSize: isMobile ? 12 : 13, fontWeight: 700,
