@@ -32,36 +32,36 @@ const features = [
 ];
 
 const collaborators = [
-	{
-		name: "Adhikaxx88",
-		role: "Adhika Gunawan 2802438205",
-		description:
-			"Backend Developer and AI Engineer - Developed the core deep-learning model and backend infrastructure for phishing URL analysis.",
-	},
-	{
-		name: "Alvin",
-		role: "Alvin Wijaya 2802393062",
-		description:
-			"UI/UX Designer - Designed the interface and user experience for the phishing detection system.",
-	},
-	{
-		name: "Felix",
-		role: "Felix Yung 2802394462",
-		description:
-			"Frontend Developer - Implemented the responsive interface, focusing on usability and visual consistency.",
-	},
-	{
-		name: "Andrewyungg",
-		role: "Andrew Yung 2802394424",
-		description:
-			"Frontend Developer - Developed frontend components and interactions to help users navigate the phishing detection tool.",
-	},
-	{
-		name: "Tokesi",
-		role: "Tokesi Lukynawa 2802394525",
-		description:
-			"UI/UX Designer - Contributed to the visual design and user experience of the application.",
-	},
+  {
+    name: "Adhikaxx88",
+    role: "Adhika Gunawan 2802438205",
+    description:
+      "Backend Developer and AI Engineer - Developed the core deep-learning model and backend infrastructure for phishing URL analysis.",
+  },
+  {
+    name: "Alvin",
+    role: "Alvin Wijaya 2802393062",
+    description:
+      "UI/UX Designer - Designed the interface and user experience for the phishing detection system.",
+  },
+  {
+    name: "Felix",
+    role: "Felix Yung 2802394462",
+    description:
+      "Frontend Developer - Implemented the responsive interface, focusing on usability and visual consistency.",
+  },
+  {
+    name: "Andrewyungg",
+    role: "Andrew Yung 2802394424",
+    description:
+      "Frontend Developer - Developed frontend components and interactions to help users navigate the phishing detection tool.",
+  },
+  {
+    name: "Tokesi",
+    role: "Tokesi Lukynawa 2802394525",
+    description:
+      "UI/UX Designer - Contributed to the visual design and user experience of the application.",
+  },
 ];
 
 const panelStyle: CSSProperties = {
