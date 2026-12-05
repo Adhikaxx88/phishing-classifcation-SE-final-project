@@ -221,6 +221,10 @@ export function LinkPredictor({ initialUrl = "" }: { initialUrl?: string }) {
 							<div style={{ display: "flex", gap: 8, marginBottom: 14 }}>
 								<input
 									value={url}
+									inputMode="url"
+									autoCapitalize="none"
+									autoCorrect="off"
+									spellCheck={false}
 									onChange={(e) => setUrl(e.target.value)}
 									onKeyDown={(e) => e.key === "Enter" && handleAnalyze()}
 									placeholder="https://example.com"
