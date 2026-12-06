@@ -159,7 +159,7 @@ export function AboutUs() {
               lineHeight: 1.7,
             }}
           >
-            A URL ANALYSIS TOOL DESIGNED TO HELP USERS RECOGNIZE PHISHING THREATS
+            AN URL ANALYSIS TOOL DESIGNED TO HELP USERS RECOGNIZE PHISHING THREATS
           </p>
           <NeonSeparator />
         </header>
