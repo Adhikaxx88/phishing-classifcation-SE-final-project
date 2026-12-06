@@ -374,7 +374,7 @@ export function AboutUs() {
 							</h2>
 							<p style={{ color: "rgba(224,224,224,0.76)", fontSize: 13, lineHeight: 1.9, margin: 0 }}>
 								PhishGuard is a phishing detection project that analyzes submitted URLs
-								and uses a deep-learning model to identify links that may be malicious.
+								and uses a deep learning model to identify links that may be malicious.
 								It aims to make checking suspicious links more accessible through a
 								straightforward interface.
 							</p>
