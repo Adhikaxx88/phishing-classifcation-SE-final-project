@@ -159,4 +159,4 @@
 - Icons: lucide-react. Charts: recharts. Animation: framer-motion. Particles: tsparticles. 3D: three.
 - Languages: English and Indonesian through `LanguageContext`, saved in `localStorage` as `phishguard_lang`.
 - `theme.css` is also holds shadcn style tokens (light and dark, radius 0.625rem, chart colors). They are ready for the `ui/` components, but the current screens do not use them.
-- The original design notes are in `.project/specs/`, in Indonesian. tes
+- The original design notes are in `.project/specs/`, in Indonesian. andrew
