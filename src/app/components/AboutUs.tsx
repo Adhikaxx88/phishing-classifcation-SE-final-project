@@ -227,7 +227,7 @@ export function AboutUs() {
 							))}
 						</div>
 						<a
-							href="https://github.com/Adhikaxx88/hci-url-phising-classification"
+							href="https://github.com/Adhikaxx88/phishing-classifcation-SE-final-project"
 							target="_blank"
 							rel="noopener noreferrer"
 							style={{
